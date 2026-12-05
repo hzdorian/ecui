@@ -28,7 +28,7 @@ importers:
         version: 5.2.2
       grunt-contrib-watch:
         specifier: 1.1.0
-        version: 1.1.0
+        version: 1.1.0(supports-color@7.2.0)
       grunt-php:
         specifier: 3.0.0
         version: 3.0.0(grunt@1.6.1)
@@ -145,8 +145,8 @@ packages:
   copy-anything@2.0.6:
     resolution: {integrity: sha512-1j20GZTsvKNkc4BY3NpMOM8tt///wY3FpIzozTOFO2ffuZcV61nojHXVKIy3WM+7ADCy5FVhdZYHYDdgTU0yJw==}
 
-  cross-spawn@6.0.6:
-    resolution: {integrity: sha512-VqCUuhcd1iB+dsv8gxPttb5iZh/D0iubSP21g36KXdEuf6I5JiioesUVjpCdHV9MZRUfVFlvwtIUyPfxo5trtw==}
+  cross-spawn@6.0.10:
+    resolution: {integrity: sha512-mnRI2snHxN8nPvnqtsrVOngbIkcUnyary9aVcA7+tlvMDPRMo0Uo5zqrQl6AvuIdzlbiXGyOTvQ+meGTYaTi4A==}
     engines: {node: '>=4.8'}
 
   dateformat@4.6.3:
@@ -982,7 +982,7 @@ snapshots:
     dependencies:
       is-what: 3.14.1
 
-  cross-spawn@6.0.6:
+  cross-spawn@6.0.10:
     dependencies:
       nice-try: 1.0.5
       path-key: 2.0.1
@@ -992,9 +992,11 @@ snapshots:
 
   dateformat@4.6.3: {}
 
-  debug@3.2.7:
+  debug@3.2.7(supports-color@7.2.0):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 7.2.0
 
   detect-file@1.0.0: {}
 
@@ -1035,7 +1037,7 @@ snapshots:
 
   execa@1.0.0:
     dependencies:
-      cross-spawn: 6.0.6
+      cross-spawn: 6.0.10
       get-stream: 4.1.0
       is-stream: 1.1.0
       npm-run-path: 2.0.2
@@ -1212,12 +1214,12 @@ snapshots:
       uglify-js: 3.19.3
       uri-path: 1.0.0
 
-  grunt-contrib-watch@1.1.0:
+  grunt-contrib-watch@1.1.0(supports-color@7.2.0):
     dependencies:
       async: 2.6.4
       gaze: 1.1.3
       lodash: 4.17.21
-      tiny-lr: 1.1.1
+      tiny-lr: 1.1.1(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -1678,10 +1680,10 @@ snapshots:
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
-  tiny-lr@1.1.1:
+  tiny-lr@1.1.1(supports-color@7.2.0):
     dependencies:
       body: 5.1.0
-      debug: 3.2.7
+      debug: 3.2.7(supports-color@7.2.0)
       faye-websocket: 0.10.0
       livereload-js: 2.4.0
       object-assign: 4.1.1
