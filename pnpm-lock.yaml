@@ -28,7 +28,7 @@ importers:
         version: 5.2.2
       grunt-contrib-watch:
         specifier: 1.1.0
-        version: 1.1.0
+        version: 1.1.0(supports-color@7.2.0)
       grunt-php:
         specifier: 3.0.0
         version: 3.0.0(grunt@1.6.1)
@@ -750,8 +750,8 @@ packages:
     resolution: {integrity: sha512-V1fGg9i4CL3qesB6U0L6XAm4xOJiHmt4QAacazumuasc03BvtFGIMCduv01JWQ69Nv+JST9TqhSCiJoxoY031w==}
     engines: {node: '>=0.10.0'}
 
-  semver@5.7.2:
-    resolution: {integrity: sha512-cBznnQ9KjJqU67B52RMC65CMarK2600WFnbkcaiwWq3xy/5haFJlshgnpjovMVJ+Hff49d8GEn0b87C5pDQ10g==}
+  semver@5.7.3:
+    resolution: {integrity: sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==}
     hasBin: true
 
   shebang-command@1.2.0:
@@ -917,7 +917,7 @@ snapshots:
   bin-version-check@4.0.0:
     dependencies:
       bin-version: 3.1.0
-      semver: 5.7.2
+      semver: 5.7.3
       semver-truncate: 1.1.2
 
   bin-version@3.1.0:
@@ -986,15 +986,17 @@ snapshots:
     dependencies:
       nice-try: 1.0.5
       path-key: 2.0.1
-      semver: 5.7.2
+      semver: 5.7.3
       shebang-command: 1.2.0
       which: 1.3.1
 
   dateformat@4.6.3: {}
 
-  debug@3.2.7:
+  debug@3.2.7(supports-color@7.2.0):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 7.2.0
 
   detect-file@1.0.0: {}
 
@@ -1212,12 +1214,12 @@ snapshots:
       uglify-js: 3.19.3
       uri-path: 1.0.0
 
-  grunt-contrib-watch@1.1.0:
+  grunt-contrib-watch@1.1.0(supports-color@7.2.0):
     dependencies:
       async: 2.6.4
       gaze: 1.1.3
       lodash: 4.17.21
-      tiny-lr: 1.1.1
+      tiny-lr: 1.1.1(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -1402,7 +1404,7 @@ snapshots:
   make-dir@2.1.0:
     dependencies:
       pify: 4.0.1
-      semver: 5.7.2
+      semver: 5.7.3
     optional: true
 
   make-iterator@1.0.1:
@@ -1611,9 +1613,9 @@ snapshots:
 
   semver-truncate@1.1.2:
     dependencies:
-      semver: 5.7.2
+      semver: 5.7.3
 
-  semver@5.7.2: {}
+  semver@5.7.3: {}
 
   shebang-command@1.2.0:
     dependencies:
@@ -1678,10 +1680,10 @@ snapshots:
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
-  tiny-lr@1.1.1:
+  tiny-lr@1.1.1(supports-color@7.2.0):
     dependencies:
       body: 5.1.0
-      debug: 3.2.7
+      debug: 3.2.7(supports-color@7.2.0)
       faye-websocket: 0.10.0
       livereload-js: 2.4.0
       object-assign: 4.1.1
